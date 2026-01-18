@@ -10,7 +10,7 @@ app.use(express.json());
 const db = mysql.createConnection({
   host: "localhost",
   user: "root",
-  password: "12345678", 
+  password: "", 
   database: "rotamceptemi_db",
 });
 
