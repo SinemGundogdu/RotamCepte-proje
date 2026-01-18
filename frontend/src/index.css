@@ -1,0 +1,14 @@
+html, body, #root {
+  height: auto;
+  min-height: 100%;
+  margin: 0;
+  padding: 0;
+  overflow: auto;
+}
+
+
+/* Harita bileşeninin tüm alanı kaplamasını sağlar */
+.leaflet-container {
+  width: 100% !important;
+  height: 100% !important;
+}
